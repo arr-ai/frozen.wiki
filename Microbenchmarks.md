@@ -1,5 +1,7 @@
 # Trying various bucket sizes
 
+As at [de7b14b](https://github.com/marcelocantos/frozen/commit/de7b14b1a87e44da3b7c3c746c25f50dfebe6560).
+
 ## 2 (hamtBits = 1)
 
 ```
