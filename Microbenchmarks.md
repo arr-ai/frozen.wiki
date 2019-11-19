@@ -28,7 +28,7 @@ BenchmarkInsertFrozen-8           	 1000000	      2141 ns/op	    1577 B/op	     
 BenchmarkInsertFrozen1M-8         	  687364	      2523 ns/op	    1725 B/op	      11 allocs/op
 ```
 
-# Comparing frozen (8-buckets) with other approaches
+# Comparing frozen (8 buckets) with other approaches
 
 ```
 BenchmarkInsertMapInt-8           	 5597262	       226 ns/op	      64 B/op	       0 allocs/op
