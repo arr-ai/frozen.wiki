@@ -1,1 +1,1 @@
-* Ideal Hash Trees, Phil Bagwell: http://lampwww.epfl.ch/papers/idealhashtrees.pdf
+* _Ideal Hash Trees_, Phil Bagwell: http://lampwww.epfl.ch/papers/idealhashtrees.pdf
